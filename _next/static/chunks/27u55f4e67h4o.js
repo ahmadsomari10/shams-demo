@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,17406,a=>{"use strict";var b=a.i(71645);a.s(["LocaleDir",0,function({lang:a}){return(0,b.useLayoutEffect)(()=>{document.documentElement.lang=a,document.documentElement.dir="ar"===a?"rtl":"ltr"},[a]),null}])}]);
